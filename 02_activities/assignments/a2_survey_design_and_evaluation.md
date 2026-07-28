@@ -40,30 +40,84 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to understand why entry- and lower-level employees are leaving the company. The survey will measure employee satisfaction, workplace concerns, and factors that may influence decisions to stay or leave. The results will help the HR department to identify changes that could improve employee retention.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target pop: All current entry- and lower-level employees at the tech company.
+
+Sampling frame: The company’s HR employee list for all current entry- and lower-level employees.
+
+Sampling units: Individual employees selected from the HR employee list.
+
+Observational units: Individual employees who complete the survey.
+
+Sampling strategy: Stratified random sampling --  Employees will be divided into strata by department, and a random sample will be selected from each department. This ensures that departments with different workplace experiences are represented.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How satisfied are you with your current role?
+   - Very satisfied
+   - Satisfied
+   - Neutral
+   - Dissatisfied
+   - Very dissatisfied
+
+2. How likely are you to look for a job outside the company in the next six months?
+   - Very likely
+   - Likely
+   - Unsure
+   - Unlikely
+   - Very unlikely
+
+3. How satisfied are you with your current pay and benefits?
+   - Very satisfied
+   - Satisfied
+   - Neutral
+   - Dissatisfied
+   - Very dissatisfied
+
+4. How manageable is your current workload?
+   - Very manageable
+   - Manageable
+   - Neutral
+   - Unmanageable
+   - Very unmanageable
+
+5. How supported do you feel by your manager/immediate supervisor?
+   - Very supported
+   - Supported
+   - Neutral
+   - Unsupported
+   - Very unsupported
+
+6. Which factor most affects your decision to stay at or leave the company?
+   - Pay and benefits
+   - Workload
+   - Career growth
+   - Manager support
+   - Work-life balance
+   - Workplace culture
+   - Other
+
+7. How clear are your opportunities for promotion or career growth?
+   - Very clear
+   - Clear
+   - Neutral
+   - Unclear
+   - Very unclear
+
+8. What is one change the company could make to improve your satisfaction at work?
+   - Open response
+
+
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +125,22 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Cross-sectional sample survey (stratified probability sampling).
+2. Sample size: Approximately 50,000 field sample units were used. About 40,000 invitation letters were sent, and 24,000 completed questionnaires were expected.
+3. Target population: Persons aged 15 years and older living in Canada’s ten provinces, excluding full-time residents of institutions.
+4. Sampling frame: A frame combining landline and cellular telephone numbers from Census and administrative sources with Statistics Canada’s dwelling frame. Sampling units consisted of groups of telephone numbers. The final-stage units were individuals within selected households.
+5. Survey mode(s): Electronic questionnaire and CATI (meaning computer-assisted telephone interviewing).
+6. Timeline: Data were collected from 2018-09-04 to 2018-12-28.
+7. Response rate: 41.9%.
+8. Weights: The file includes WGHT_PER for person-level estimates. Bootstrap weights were also created for design-based variance estimation.
+9. Data processing: Statistics Canada used generalized processing steps, automatic and manual edits, consistency edits, flow edits, and CATI range checks.
+10. Cleaning, imputation, etc: Missing values were filled mainly using donor imputation. Mean imputation was used when donor imputation could not be used.
+11. Sources of error: Sampling error and non-sampling error, including coverage error, non-response error, response error, and processing error.
+12. Limitations, known biases, etc: Households without telephones were excluded from the survey population. Non-response may create bias, although weights were adjusted to reduce this issue.
+13. Link to documentation and any additional sources used: 
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+
 ```
 
 ## Rubric
